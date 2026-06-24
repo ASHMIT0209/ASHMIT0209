@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Ashmit 👋
 
-<!--
-**ASHMIT0209/ASHMIT0209** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech student in AI & Data Science at VIPS-TC, Delhi (2024–2028).  
+I like working with data — cleaning it, finding patterns in it, and building 
+things on top of it.
 
-Here are some ideas to get you started:
+## 🛠 What I work with
+Python · Pandas · NumPy · Matplotlib · Scikit-learn · React.js
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Current Projects
+**Student Performance Analyser** — college data + Linear Regression + live AI chatbot
+**NY Housing Price Predictor** — 20k row Kaggle dataset, full data pipeline (in progress)
+
+## 🏆 Highlights
+Finalist in 3 hackathons
+CGPA: 8.3/10 (1st Year)
+
+## 📫 Reach me
+[LinkedIn](https://www.linkedin.com/in/ashmit-aggarwal-85415a326) · aggarwalashmit16@gmail.com
