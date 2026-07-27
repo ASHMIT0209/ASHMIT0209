@@ -13,7 +13,7 @@ Python · Pandas · NumPy · Matplotlib · Scikit-learn · React.js
 
 ## 🏆 Highlights
 Finalist in 3 hackathons
-CGPA: 8.3/10 (1st Year)
+CGPA: 8.1/10
 
 ## 📫 Reach me
 [LinkedIn](https://www.linkedin.com/in/ashmit-aggarwal-85415a326) · aggarwalashmit16@gmail.com
